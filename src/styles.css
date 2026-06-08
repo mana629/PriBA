@@ -63,6 +63,8 @@
   --color-sidebar-ring: var(--sidebar-ring);
   --font-display: "Fraunces", Georgia, serif;
   --font-sans: "Inter", system-ui, sans-serif;
+  --color-gold: var(--gold);
+  --color-brand-pink: var(--brand-pink);
 }
 
 :root {
